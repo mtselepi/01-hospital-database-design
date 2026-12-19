@@ -1,6 +1,6 @@
-#Hospital Database Design
+Hospital Database Design
 
-##Overview
+Overview
 
 This project focuses on designing a relational database for a fictional hospital using synthetic healthcare data.
 
@@ -17,9 +17,7 @@ Objectives
 
 Dataset
 
-Synthetic healthcare data generated using Synthea.
-
-No real patient information will be used.
+Synthetic healthcare data generated using Synthea. No real patient information will be used.
 
 Technologies & Tools
 
@@ -31,8 +29,8 @@ Technologies & Tools
 
 Project Status
 
-🟡 In progress – initial project setup.
+* In progress – initial project setup.
 
 Learning Outcomes
 
-This section will be updated as the project develops to document the concepts, techniques and skills learned.
+(This section will be updated as the project develops to document the concepts, techniques and skills learned.)
