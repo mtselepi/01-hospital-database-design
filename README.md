@@ -29,7 +29,7 @@ Synthetic healthcare data generated using Synthea. No real patient information w
 
 ## Project Status
 
-*In progress* Initial project setup.
+*In progress*: Initial project setup.
 
 ## Learning Outcomes
 
